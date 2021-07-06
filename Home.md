@@ -1,0 +1,1 @@
+![](<a href="https://ibb.co/mJYyp5R"><img src="https://i.ibb.co/sjD179g/Epiz-nn-Calculator-output.jpg" alt="Epiz-nn-Calculator-output" border="0"></a>)
